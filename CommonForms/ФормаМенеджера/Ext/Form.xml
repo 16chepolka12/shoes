@@ -1,0 +1,64 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.19">
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
+	<ChildItems>
+		<UsualGroup name="Группа1" id="4">
+			<ExtendedTooltip name="Группа1РасширеннаяПодсказка" id="5"/>
+			<ChildItems>
+				<PictureDecoration name="Иконка" id="1">
+					<Font ref="style:NormalTextFont" height="48" kind="StyleItem" scale="100"/>
+					<Title formatted="false">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Иконка</v8:content>
+						</v8:item>
+					</Title>
+					<PictureSize>ByFontSize</PictureSize>
+					<Picture>
+						<xr:Ref>CommonPicture.Иконка</xr:Ref>
+						<xr:LoadTransparent>true</xr:LoadTransparent>
+					</Picture>
+					<ContextMenu name="ИконкаКонтекстноеМеню" id="2"/>
+					<ExtendedTooltip name="ИконкаРасширеннаяПодсказка" id="3"/>
+				</PictureDecoration>
+				<LabelDecoration name="Декорация2" id="12">
+					<Font ref="style:NormalTextFont" faceName="Times New Roman" height="48" bold="false" italic="true" underline="false" strikeout="false" kind="StyleItem" scale="100"/>
+					<Title formatted="false">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>ОБУВЬ</v8:content>
+						</v8:item>
+					</Title>
+					<ContextMenu name="Декорация2КонтекстноеМеню" id="13"/>
+					<ExtendedTooltip name="Декорация2РасширеннаяПодсказка" id="14"/>
+				</LabelDecoration>
+				<LabelDecoration name="Декорация1" id="9">
+					<BackColor>style:ButtonBackColor</BackColor>
+					<ContextMenu name="Декорация1КонтекстноеМеню" id="10"/>
+					<ExtendedTooltip name="Декорация1РасширеннаяПодсказка" id="11"/>
+				</LabelDecoration>
+				<LabelDecoration name="Декорация3" id="15">
+					<ContextMenu name="Декорация3КонтекстноеМеню" id="16"/>
+					<ExtendedTooltip name="Декорация3РасширеннаяПодсказка" id="17"/>
+				</LabelDecoration>
+				<LabelDecoration name="Заказы" id="6">
+					<TextColor>#7FFF00</TextColor>
+					<Font ref="style:NormalTextFont" faceName="Times New Roman" height="48" bold="false" italic="false" underline="true" strikeout="false" kind="StyleItem" scale="100"/>
+					<Title formatted="false">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Заказы</v8:content>
+						</v8:item>
+					</Title>
+					<Hyperlink>true</Hyperlink>
+					<ContextMenu name="ЗаказыКонтекстноеМеню" id="7"/>
+					<ExtendedTooltip name="ЗаказыРасширеннаяПодсказка" id="8"/>
+					<Events>
+						<Event name="Click">ЗаказыНажатие</Event>
+					</Events>
+				</LabelDecoration>
+			</ChildItems>
+		</UsualGroup>
+	</ChildItems>
+	<Attributes/>
+</Form>

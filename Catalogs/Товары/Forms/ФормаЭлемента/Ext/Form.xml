@@ -1,0 +1,156 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.19">
+	<WindowOpeningMode>LockOwnerWindow</WindowOpeningMode>
+	<UseForFoldersAndItems>Items</UseForFoldersAndItems>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
+	<Events>
+		<Event name="OnOpen">ПриОткрытии</Event>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+		<Event name="BeforeWriteAtServer">ПередЗаписьюНаСервере</Event>
+	</Events>
+	<ChildItems>
+		<UsualGroup name="Группа3" id="38">
+			<Group>AlwaysHorizontal</Group>
+			<ExtendedTooltip name="Группа3РасширеннаяПодсказка" id="39"/>
+			<ChildItems>
+				<UsualGroup name="Группа1" id="31">
+					<ExtendedTooltip name="Группа1РасширеннаяПодсказка" id="32"/>
+					<ChildItems>
+						<PictureField name="АдресКартинки" id="33">
+							<DataPath>АдресКартинки</DataPath>
+							<TitleLocation>None</TitleLocation>
+							<PictureSize>Proportionally</PictureSize>
+							<Hyperlink>true</Hyperlink>
+							<ContextMenu name="АдресКартинкиКонтекстноеМеню" id="34"/>
+							<ExtendedTooltip name="АдресКартинкиРасширеннаяПодсказка" id="35"/>
+							<Events>
+								<Event name="Click">АдресНажатие</Event>
+							</Events>
+						</PictureField>
+					</ChildItems>
+				</UsualGroup>
+				<UsualGroup name="Группа2" id="36">
+					<ExtendedTooltip name="Группа2РасширеннаяПодсказка" id="37"/>
+					<ChildItems>
+						<InputField name="Код" id="1">
+							<DataPath>Объект.Code</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+							<ContextMenu name="КодКонтекстноеМеню" id="2"/>
+							<ExtendedTooltip name="КодРасширеннаяПодсказка" id="3"/>
+						</InputField>
+						<InputField name="Наименование" id="4">
+							<DataPath>Объект.Description</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+							<ContextMenu name="НаименованиеКонтекстноеМеню" id="5"/>
+							<ExtendedTooltip name="НаименованиеРасширеннаяПодсказка" id="6"/>
+						</InputField>
+						<InputField name="Артикул" id="7">
+							<DataPath>Объект.Артикул</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+							<ContextMenu name="АртикулКонтекстноеМеню" id="8"/>
+							<ExtendedTooltip name="АртикулРасширеннаяПодсказка" id="9"/>
+						</InputField>
+						<InputField name="ЕдиницаИзмрения" id="10">
+							<DataPath>Объект.ЕдиницаИзмрения</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+							<ContextMenu name="ЕдиницаИзмренияКонтекстноеМеню" id="11"/>
+							<ExtendedTooltip name="ЕдиницаИзмренияРасширеннаяПодсказка" id="12"/>
+						</InputField>
+						<InputField name="Поставщик" id="16">
+							<DataPath>Объект.Поставщик</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+							<ContextMenu name="ПоставщикКонтекстноеМеню" id="17"/>
+							<ExtendedTooltip name="ПоставщикРасширеннаяПодсказка" id="18"/>
+						</InputField>
+						<UsualGroup name="Группа4" id="46">
+							<Group>AlwaysHorizontal</Group>
+							<ExtendedTooltip name="Группа4РасширеннаяПодсказка" id="47"/>
+							<ChildItems>
+								<InputField name="Цена" id="13">
+									<DataPath>Объект.Цена</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ЦенаКонтекстноеМеню" id="14"/>
+									<ExtendedTooltip name="ЦенаРасширеннаяПодсказка" id="15"/>
+								</InputField>
+								<LabelDecoration name="НоваяЦена" id="48">
+									<TextColor>style:SpecialTextColor</TextColor>
+									<ContextMenu name="НоваяЦенаКонтекстноеМеню" id="49"/>
+									<ExtendedTooltip name="НоваяЦенаРасширеннаяПодсказка" id="50"/>
+								</LabelDecoration>
+							</ChildItems>
+						</UsualGroup>
+						<InputField name="КатегорияТовара" id="19">
+							<DataPath>Объект.КатегорияТовара</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+							<ContextMenu name="КатегорияТовараКонтекстноеМеню" id="20"/>
+							<ExtendedTooltip name="КатегорияТовараРасширеннаяПодсказка" id="21"/>
+						</InputField>
+						<InputField name="ОписаниеТовара" id="25">
+							<DataPath>Объект.ОписаниеТовара</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+							<ContextMenu name="ОписаниеТовараКонтекстноеМеню" id="26"/>
+							<ExtendedTooltip name="ОписаниеТовараРасширеннаяПодсказка" id="27"/>
+						</InputField>
+						<InputField name="Производитель" id="40">
+							<DataPath>Объект.Производитель</DataPath>
+							<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+							<ContextMenu name="ПроизводительКонтекстноеМеню" id="41"/>
+							<ExtendedTooltip name="ПроизводительРасширеннаяПодсказка" id="42"/>
+						</InputField>
+						<InputField name="КоличествоНаСкладе" id="43">
+							<DataPath>Объект.КоличествоНаСкладе</DataPath>
+							<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+							<ContextMenu name="КоличествоНаСкладеКонтекстноеМеню" id="44"/>
+							<ExtendedTooltip name="КоличествоНаСкладеРасширеннаяПодсказка" id="45"/>
+						</InputField>
+					</ChildItems>
+				</UsualGroup>
+				<UsualGroup name="Группа5" id="51">
+					<ExtendedTooltip name="Группа5РасширеннаяПодсказка" id="52"/>
+					<ChildItems>
+						<InputField name="ДействующаяСкидка" id="22">
+							<DataPath>Объект.ДействующаяСкидка</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+							<Font ref="style:NormalTextFont" kind="StyleItem" scale="100"/>
+							<ContextMenu name="ДействующаяСкидкаКонтекстноеМеню" id="23"/>
+							<ExtendedTooltip name="ДействующаяСкидкаРасширеннаяПодсказка" id="24"/>
+						</InputField>
+					</ChildItems>
+				</UsualGroup>
+			</ChildItems>
+		</UsualGroup>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:CatalogObject.Товары</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+			<SavedData>true</SavedData>
+		</Attribute>
+		<Attribute name="АдресКартинки" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Адрес картинки</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+	</Attributes>
+</Form>
